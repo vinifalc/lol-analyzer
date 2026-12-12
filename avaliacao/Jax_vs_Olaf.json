@@ -1,20 +1,21 @@
 {
-  "resumo": "Confronto equilibrado: desvie da Q (Ressaca) e evite que Olaf recupere o machado para reduzir a pressão dele na rota.",
-  "inicio_da_partida": "Comece de Lâmina de Doran e Poção de Vida; Botas Galvanizadas de Aço são a opção mais escolhida.",
+  "resumo": "Confronto equilibrado: desvie da Ressaca (Q) e impeça Olaf de recuperar o machado para reduzir a pressão dele.",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; considere Botas Galvanizadas de Aço.",
   "fase_de_rotas": [
-    "Desvie da Q (Ressaca); se Olaf recuperar o machado, o tempo de recarga dela é redefinido.",
-    "Quando Olaf estiver com pouca Vida, use E (Contra-Ataque) para conter a pressão da passiva. Ela não é desativada por E; durante R (Ragnarok), Olaf fica imune a desarmes, então não conte com o atordoamento."
+    "Evite a Ressaca (Q) e não deixe Olaf apanhar o machado: isso reduz a agressividade dele na rota.",
+    "Quando Olaf estiver com pouca Vida, use E (Contra-Ataque) para negar a janela da passiva; durante R (Ragnarok), ele fica imune a desarmes, então não conte com o atordoamento."
   ],
-  "plano_de_jogo": "Jax tende a ter vantagem em partidas muito longas; jogue com paciência e busque estender a partida.",
-  "historico": "Com Jax: 8 vitórias e 6 derrotas em 14 partidas. Contra Olaf: 1 vitória e 3 derrotas; amostra pequena.",
+  "plano_de_jogo": "A tendência oscila, mas Jax fica melhor aos 40 min (56,5%): priorize farm seguro para chegar forte ao fim.",
+  "historico": "Com Jax, você tem 8 vitórias e 6 derrotas em 14 partidas; contra Olaf, 1 vitória e 3 derrotas — amostra pequena.",
+  "ultima_partida": "Na última vez, há 3 meses, com Tryndamere, derrota (11/9) → com Jax, respeite a Ressaca e não confie no atordoamento durante Ragnarok.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → evite se expor à Q (Ressaca) e ao machado que Olaf pode recuperar.",
-    "CS aos 10 min (58,9 x 70) → priorize coletar tropas sem se aproximar da Q (Ressaca).",
-    "Ouro entre 10 e 15 min (-134,1 x 0) → impeça Olaf de recuperar o machado para reduzir a pressão durante a rota."
+    "Mortes antes dos 10 min (1,7 x 1) → evite avançar para trocar se Olaf ainda puder acertar a Ressaca.",
+    "CS aos 10 min (58,9 x 70) → aproveite quando o machado de Olaf estiver fora de alcance para priorizar os últimos golpes."
   ],
   "fontes": [
-    "caminho_natural",
-    "perfil_do_jogador",
-    "historico_pessoal"
+    "Confronto e habilidades",
+    "Perfil de partidas",
+    "Histórico pessoal",
+    "Partida anterior"
   ]
 }

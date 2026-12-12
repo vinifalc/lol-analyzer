@@ -1,19 +1,22 @@
 {
-  "resumo": "Quinn vs. Teemo é equilibrado; jogue pela janela em que o Dardo Ofuscante não pode atrapalhar sua passiva.",
-  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida. Botas da Rapidez são a opção recomendada.",
+  "resumo": "Confronto equilibrado: procure trocas quando o Q do Teemo estiver indisponível.",
+  "inicio_da_partida": "Comece de Lâmina de Doran e Poção de Vida; Botas da Rapidez são a opção recomendada.",
   "fase_de_rotas": [
-    "O Dardo Ofuscante (Q) cega Quinn e bloqueia o acionamento da sua P; espere Teemo errar ou a cegueira acabar antes de buscar uma troca.",
-    "O Tiro Tóxico (E) pune quem é atingido e recua. Mantenha distância segura até estar pronta para atacar, em vez de fazer uma troca curta e recuar envenenada."
+    "O Q (Dardo Ofuscante) cega e bloqueia sua P (passiva); evite ser atingida antes de tentar ativá-la.",
+    "O E (Tiro Tóxico) pune quem recua depois de ser acertado: mantenha distância até estar pronta para atacar.",
+    "Use a Lente do Oráculo para encontrar e destruir cogumelos do R (Armadilha Venenosa) em locais importantes."
   ],
-  "plano_de_jogo": "Quinn tende a cair em partidas muito longas, com 33,3% de vitórias; tente converter a rota equilibrada em vantagem antes disso. Use a Lente do Oráculo para localizar e destruir os cogumelos de Teemo em áreas importantes.",
+  "plano_de_jogo": "Quinn tende a perder força em partidas longas; tente transformar a janela da rota em vantagem e não deixe o jogo se arrastar.",
   "historico": "Com Quinn: 8 vitórias e 11 derrotas em 19 partidas. Contra Teemo: 3 vitórias e 5 derrotas em 8 partidas; amostra pequena.",
+  "ultima_partida": "Na última vez, há 4 meses, com Quinn, vitória apesar de muitas mortes e desvantagem de ouro → use a Lente do Oráculo para limpar cogumelos do R.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → não force a troca enquanto o Dardo Ofuscante (Q) puder cegar e bloquear sua P.",
-    "CS aos 10 min (58,9 x 70) → evite disputar tropas expostas enquanto Teemo ainda pode usar o Dardo Ofuscante (Q)."
+    "Mortes antes dos 10 min (1,7 x 1) → respeite a invisibilidade de Técnicas de Guerrilha nos arbustos e evite avançar sem visão.",
+    "CS aos 10 min (58,9 x 70) → priorize tropas fora do alcance do E (Tiro Tóxico) enquanto espera uma abertura para atacar."
   ],
   "fontes": [
     "Caminho natural",
     "Perfil do jogador",
-    "Histórico pessoal"
+    "Histórico pessoal",
+    "Última partida no confronto"
   ]
 }

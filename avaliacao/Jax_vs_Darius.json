@@ -1,19 +1,22 @@
 {
-  "resumo": "Jax tem vantagem na rota e nos abates solo: use as janelas de recarga do machado de Darius para pressionar.",
-  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida.",
+  "resumo": "Jax tem vantagem na rota e no abate solo; aproveite-a sem deixar Darius acumular Hemorragia.",
+  "inicio_da_partida": "Comece de Lâmina de Doran e Poção de Vida; priorize Botas Galvanizadas de Aço.",
   "fase_de_rotas": [
-    "Quando Darius usar E (Apreender), ative E (Contra-Ataque) para atordoá-lo, acerte-o e recue com Q (Salto Atacante).",
-    "Cuidado com Q (Dizimar): a lâmina causa mais dano e cura Darius se atingir você."
+    "Quando Darius usar E (Apreender), ative E (Contra-ataque) para atordoá-lo, acerte-o e recue com Q (Salto Atacante).",
+    "Se o Q (Dizimar) de Darius estiver em recarga, pressione: ele fica vulnerável. Evite a lâmina do Q, que causa mais dano e cura Darius."
   ],
-  "plano_de_jogo": "Darius tem pouca capacidade de escapar: quando o machado dele estiver em recarga, pressione; considere Botas Galvanizadas de Aço.",
-  "historico": "Com Jax: 8 vitórias e 6 derrotas em 14 partidas. Contra Darius: 1 vitória e 3 derrotas; amostra pequena. Como o confronto favorece Jax, o histórico sugere que o problema está na execução.",
+  "plano_de_jogo": "Jax cresce em partidas muito longas, chegando a 56,5% de vitórias aos 40 minutos; preserve-se para escalar.",
+  "historico": "Com Jax: 8 vitórias e 6 derrotas em 14 partidas. Contra Darius: 1 vitória e 3 derrotas em 4 (amostra pequena). Apesar da vantagem de Jax no confronto, o histórico ruim aponta execução como ponto a corrigir.",
+  "ultima_partida": "Na última vez, há 3 meses, com Aatrox, derrota com 10 mortes → contra Darius, evite prolongar lutas e acumular Hemorragia até fortalecer o R (Guilhotina de Noxus).",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → evite estender trocas e acumular Hemorragia de Darius.",
-    "CS aos 10 min (58,9 x 70) → aproveite a recarga de Q (Dizimar) de Darius para garantir tropas."
+    "mortes antes dos 10 min (1,7 x 1) → recue se Hemorragia estiver acumulando para não abrir espaço ao R (Guilhotina de Noxus).",
+    "CS aos 10 min (58,9 x 70) → priorize os últimos golpes fora do alcance do E (Apreender) de Darius.",
+    "ouro ganho ou perdido entre 10 e 15 min (-134,1 x 0) → quando o Q (Dizimar) de Darius estiver em recarga, use a janela para pressionar a rota."
   ],
   "fontes": [
-    "Confronto e habilidades",
-    "Tendências pessoais",
-    "Histórico pessoal"
+    "caminho natural",
+    "perfil do jogador",
+    "histórico pessoal",
+    "última partida no confronto"
   ]
 }

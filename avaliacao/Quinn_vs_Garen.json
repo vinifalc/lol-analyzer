@@ -1,21 +1,22 @@
 {
-  "resumo": "Quinn tem vantagem na rota e nos abates solo: pressione Garen quando Acerto Decisivo estiver em recarga.",
-  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida. Não conte com lentidão para segurar Garen enquanto Acerto Decisivo estiver disponível: a habilidade remove lentidões.",
+  "resumo": "Quinn tem vantagem na rota e no abate solo. Pressione Garen, mas respeite o Acerto Decisivo (Q) e Justiça Demaciana (R).",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida. Botas da Rapidez são uma opção de botas.",
   "fase_de_rotas": [
-    "Ataque Garen para interromper Perseverança; ela regenera a Vida dele se ele não sofrer dano ou habilidades recentemente.",
-    "Evite atacá-lo em arbustos: Julgamento pode causar o dano total. Se não conseguir sair do raio, mova-se entre tropas aliadas para reduzir o dano.",
-    "Quando sua Vida estiver baixa, recue: Justiça Demaciana pode executar você."
+    "Quando Acerto Decisivo (Q) estiver em recarga, aproxime-se para causar dano. Ele dá velocidade e remove lentidão, então não conte com lentidão para mantê-lo afastado.",
+    "Evite atacar Garen no arbusto: Julgamento (E) pode causar dano total. Se não conseguir sair do raio, mova-se através de tropas aliadas para reduzir o dano.",
+    "Com pouca Vida, recue do alcance de Justiça Demaciana (R). Coragem (W) dá escudo e Tenacidade por um breve período; evite gastar sua troca nessa janela."
   ],
-  "plano_de_jogo": "Aproveite a vantagem de rota para criar vantagem antes que a partida se prolongue; Quinn tende a perder força em jogos muito longos. Botas da Rapidez são a opção de botas indicada.",
-  "historico": "Com Quinn: 8 vitórias e 11 derrotas em 19 partidas. Contra Garen: 3 vitórias e 5 derrotas em 8 partidas; amostra pequena. Apesar da vantagem do confronto, o histórico indica que a execução precisa melhorar.",
+  "plano_de_jogo": "Quinn perde força nas partidas muito longas; use a vantagem de rota para acelerar e evitar chegar aos 40 minutos.",
+  "historico": "Com Quinn, você tem 8 vitórias e 11 derrotas; contra Garen, 3 vitórias e 5 derrotas em 8 partidas (amostra pequena). Apesar da vantagem de Quinn, o retrospecto negativo aponta que a execução precisa melhorar.",
+  "ultima_partida": "Na última vez, há 1 ano e 1 mês, derrota (14/9); como a partida é antiga, o jogo pode ter mudado → transforme a vantagem de Quinn em pressão sem entregar mortes a Garen.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → evite avançar enquanto Acerto Decisivo estiver disponível; ele dá velocidade, remove lentidões e silencia.",
-    "CS aos 10 min (58,9 x 70) → mantenha o farm enquanto ataca Garen para interromper Perseverança.",
-    "Ouro ganho ou perdido entre 10 e 15 min (-134,1 x 0) → converta a pressão da Quinn em vantagem sem se expor ao Julgamento nos arbustos."
+    "mortes antes dos 10 min (1,7 x 1) → recue com pouca Vida, pois Justiça Demaciana (R) pode executar você.",
+    "CS aos 10 min (58,9 x 70) → aproveite as janelas em que Acerto Decisivo (Q) está em recarga para buscar tropas com segurança.",
+    "ouro ganho ou perdido entre 10 e 15 min (-134,1 x 0) → converta a vantagem de rota sobre Garen em pressão depois da fase de rotas."
   ],
   "fontes": [
-    "caminho_natural",
-    "perfil_do_jogador",
-    "historico_pessoal"
+    "Confronto, itens e habilidades",
+    "Tendências pessoais",
+    "Histórico pessoal"
   ]
 }

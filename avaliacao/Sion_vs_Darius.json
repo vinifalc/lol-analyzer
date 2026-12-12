@@ -1,22 +1,22 @@
 {
-  "resumo": "Darius tem vantagem na rota e nos abates solo. Priorize sobreviver à Hemorragia e evite ser puxado pelo E (Apreender).",
+  "resumo": "Darius tem vantagem na rota e nos abates solo. Seu foco é limitar as trocas longas e atravessar a lane sem entregar vantagem.",
   "inicio_da_partida": "Comece com Escudo de Doran e Poção de Vida.",
   "fase_de_rotas": [
-    "Fique atento ao E (Apreender): ser puxado pode abrir espaço para Darius acumular Hemorragia.",
-    "Quando o Q (Dizimar) dele estiver em recarga e suas habilidades estiverem disponíveis, procure contestar a rota.",
-    "Se for atingido pelo Q (Dizimar), evite a lâmina: ela causa mais dano e cura Darius."
+    "Evite o E (Apreender): ser puxado pode abrir uma troca ruim. Conteste quando suas habilidades estiverem disponíveis, de preferência com o Q (Dizimar) de Darius em recarga.",
+    "Não prolongue a luta enquanto Hemorragia acumula; com 5 acúmulos, Darius recebe muito Dano de Ataque.",
+    "Fique atento ao Q (Dizimar): a lâmina causa mais dano e cura Darius quando acerta você."
   ],
-  "plano_de_jogo": "Sion tende a crescer em partidas longas; aguente a pressão de Darius na rota e jogue para o fim da partida.",
-  "historico": "Com Sion: 16 vitórias e 3 derrotas em 19 partidas. Contra Darius: 1 vitória e 3 derrotas em 4 partidas; amostra pequena.",
+  "plano_de_jogo": "Sion tem melhor desempenho em partidas muito longas; estabilize a rota para chegar a essa fase.",
+  "historico": "Com Sion, você tem 16 vitórias e 3 derrotas em 19 partidas. Contra Darius, são 1 vitória e 3 derrotas em 4 partidas; a amostra é pequena.",
+  "ultima_partida": "Na última vez, há 3 meses, com Aatrox, derrota com 10 mortes → não transfira aquele resultado para esta partida: foi com outro campeão.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → não se exponha ao E (Apreender) para disputar cada abate.",
-    "CS aos 10 min (58,9 x 70) → priorize coletar tropas em segurança, sem entrar no alcance do puxão de Darius.",
-    "Ouro entre 10 e 15 min (-134,1 x 0) → evite prolongar trocas quando Darius já acumulou Hemorragia."
+    "mortes antes dos 10 min (1,7 x 1) → evite buscar abates contra Darius enquanto Hemorragia pode se acumular.",
+    "CS aos 10 min (58,9 x 70) → priorize tropas seguras quando o E (Apreender) de Darius estiver disponível.",
+    "ouro ganho ou perdido entre 10 e 15 min (-134,1 x 0) → não force uma disputa de rota que possa ampliar a vantagem de Darius."
   ],
   "fontes": [
-    "OP.GG",
-    "Habilidades e dicas oficiais",
-    "Histórico pessoal",
-    "Perfil do jogador"
+    "Vantagens, itens e habilidades do confronto",
+    "Tendências pessoais",
+    "Histórico pessoal"
   ]
 }

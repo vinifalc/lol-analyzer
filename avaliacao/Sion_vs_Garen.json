@@ -1,21 +1,21 @@
 {
-  "resumo": "Garen tem vantagem na rota e nos abates solo: sobreviva à pressão e evite duelos desfavoráveis.",
-  "inicio_da_partida": "Comece com Escudo de Doran e Poção de Vida.",
+  "resumo": "Garen tem vantagem na rota e nos abates solo; priorize sobreviver e limitar as trocas.",
+  "inicio_da_partida": "Comece de Escudo de Doran e Poção de Vida.",
   "fase_de_rotas": [
-    "Após o nível 6, recue quando sua Vida estiver baixa: Incendiar + R (Justiça Demaciana) pode executar você.",
-    "Se E (Julgamento) pegar você, atravesse tropas aliadas para reduzir o dano; cuidado ao trocar com Garen em arbustos.",
-    "Não conte com Lentidão para escapar: Q (Acerto Decisivo) remove Lentidões e dá Velocidade de Movimento."
+    "Após o nível 6, não fique com pouca Vida: Incendiar + R (Justiça Demaciana) pode executar você.",
+    "Q (Acerto Decisivo) remove Lentidão; não conte com esse efeito para escapar quando Garen avançar.",
+    "Se E (Julgamento) pegar você, mova-se através das tropas aliadas para reduzir o dano. Evite enfrentá-lo em arbustos."
   ],
-  "plano_de_jogo": "Use Botas Galvanizadas de Aço e acumule Armadura contra o dano físico de Garen. Sion cresce em partidas muito longas; priorize chegar bem a essa fase.",
-  "historico": "Com Sion: 16 vitórias e 3 derrotas em 19 partidas. Contra Garen: 3 vitórias e 5 derrotas em 8 partidas; amostra pequena.",
+  "plano_de_jogo": "Priorize Armadura contra o dano físico de Garen e considere Botas Galvanizadas de Aço. Sion volta a crescer em partidas muito longas; sobreviva à pressão da rota para levar o jogo adiante.",
+  "historico": "Com Sion: 16 vitórias e 3 derrotas em 19 partidas. Contra Garen: 3 vitórias e 5 derrotas em 8; a amostra é pequena.",
+  "ultima_partida": "Na última vez, há 1 ano e 2 meses, vitória → não presuma que o resultado se repetirá: a partida é antiga e o jogo pode ter mudado.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → evite forçar trocas cedo contra Q (Acerto Decisivo) e E (Julgamento).",
-    "CS aos 10 min (58,9 x 70) → use habilidades para garantir tropas sem entrar no alcance de Julgamento."
+    "Mortes antes dos 10 min (1,7 x 1) → evite lutar em arbustos, onde Garen costuma causar o dano total de Julgamento.",
+    "CS aos 10 min (58,9 x 70) → use suas habilidades para farmar em vez de trocar com Garen por tropas."
   ],
   "fontes": [
-    "Confronto, itens e desempenho por duração",
-    "Habilidades e dicas oficiais de Garen",
+    "Confronto e habilidades",
     "Tendências pessoais",
-    "Histórico pessoal"
+    "Histórico e última partida"
   ]
 }
