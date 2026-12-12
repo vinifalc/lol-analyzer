@@ -1,20 +1,19 @@
 {
-  "resumo": "Quinn e Teemo têm um confronto equilibrado, então a execução da rota será decisiva.",
-  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; escolha Botas da Rapidez.",
+  "resumo": "Quinn vs. Teemo é equilibrado; jogue pela janela em que o Dardo Ofuscante não pode atrapalhar sua passiva.",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida. Botas da Rapidez são a opção recomendada.",
   "fase_de_rotas": [
-    "O Q (Dardo Ofuscante) de Teemo bloqueia sua passiva (P): evite ser atingido e não conte com ela enquanto estiver cega.",
-    "O E (Tiro Tóxico) pune quem troca e recua; mantenha distância segura até estar pronta para atacar.",
-    "Use a Lente do Oráculo para encontrar e destruir os cogumelos do R (Armadilha Venenosa) perto de locais importantes."
+    "O Dardo Ofuscante (Q) cega Quinn e bloqueia o acionamento da sua P; espere Teemo errar ou a cegueira acabar antes de buscar uma troca.",
+    "O Tiro Tóxico (E) pune quem é atingido e recua. Mantenha distância segura até estar pronta para atacar, em vez de fazer uma troca curta e recuar envenenada."
   ],
-  "plano_de_jogo": "Quinn oscila, mas seu resultado cai em partidas muito longas; procure fechar antes dos 40 minutos, quando fica em 33,3%.",
-  "historico": "Com Quinn, você tem 8 vitórias e 11 derrotas; contra Teemo, 3 vitórias e 5 derrotas, mas essa amostra é pequena.",
+  "plano_de_jogo": "Quinn tende a cair em partidas muito longas, com 33,3% de vitórias; tente converter a rota equilibrada em vantagem antes disso. Use a Lente do Oráculo para localizar e destruir os cogumelos de Teemo em áreas importantes.",
+  "historico": "Com Quinn: 8 vitórias e 11 derrotas em 19 partidas. Contra Teemo: 3 vitórias e 5 derrotas em 8 partidas; amostra pequena.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → se Teemo sair da invisibilidade, respeite o aumento temporário de Velocidade de Ataque de Elemento-Surpresa.",
-    "CS aos 10 min (58,9 x 70) → priorize os últimos golpes em vez de perseguir Teemo sob o veneno do Tiro Tóxico."
+    "Mortes antes dos 10 min (1,7 x 1) → não force a troca enquanto o Dardo Ofuscante (Q) puder cegar e bloquear sua P.",
+    "CS aos 10 min (58,9 x 70) → evite disputar tropas expostas enquanto Teemo ainda pode usar o Dardo Ofuscante (Q)."
   ],
   "fontes": [
-    "caminho_natural: confronto, dica, duração, itens, habilidades e recomendações contra Teemo.",
-    "perfil_do_jogador: mortes antes dos 10 minutos e CS aos 10 minutos.",
-    "historico_pessoal: resultados com Quinn e contra Teemo."
+    "Caminho natural",
+    "Perfil do jogador",
+    "Histórico pessoal"
   ]
 }

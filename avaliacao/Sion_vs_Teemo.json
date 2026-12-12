@@ -1,19 +1,21 @@
 {
-  "resumo": "Sion tem vantagem na rota, mas a chance de abate solo está equilibrada.",
-  "inicio_da_partida": "Contra Teemo, comece com Escudo de Doran e Poção de Vida, e compre Passos de Mercúrio.",
+  "resumo": "Sion tem vantagem na rota, mas os abates solo são equilibrados: pressione com cuidado e não dê espaço ao poke de Teemo.",
+  "inicio_da_partida": "Comece de Escudo de Doran e Poção de Vida. Antes do nível 3, mantenha distância para não ser punido.",
   "fase_de_rotas": [
-    "Antes do nível 3, mantenha distância; depois, use suas habilidades sempre que estiverem disponíveis para cutucar Teemo e disputar o controle da rota.",
-    "O E (Tiro Tóxico) pune quem é atingido e recua: fique a uma distância segura até estar pronto para atacar.",
-    "Use a Lente do Oráculo para localizar e destruir os cogumelos de Teemo em pontos importantes."
+    "Depois do nível 3, use suas habilidades disponíveis para cutucar Teemo e controlar a rota.",
+    "O E (Tiro Tóxico) pune quem recua logo após ser atingido: fique seguro até estar pronto para atacar.",
+    "Durante o Q (Dardo Ofuscante), não conte com ataques básicos. Use Lente do Oráculo para revelar e destruir cogumelos nas áreas importantes."
   ],
-  "plano_de_jogo": "Sion tende a crescer em partidas muito longas; aproveite a vantagem na rota para chegar a esse estágio sem ceder terreno.",
-  "historico": "Você tem 16 vitórias e 3 derrotas com Sion; contra Teemo, são 3 vitórias e 5 derrotas em 8 partidas, uma amostra pequena — apesar da vantagem na rota, vale rever a execução.",
+  "plano_de_jogo": "Sion oscila no meio da partida, mas cresce em jogos longos; atravesse a queda perto dos 30 min sem entregar vantagem.",
+  "historico": "Com Sion: 16 vitórias e 3 derrotas em 19 partidas. Contra Teemo: 3 vitórias e 5 derrotas em 8 partidas — amostra pequena. Apesar da vantagem de rota, o histórico negativo aponta espaço para melhorar a execução.",
   "alertas_pessoais": [
-    "mortes antes dos 10 min (1,7 x 1) → evite iniciar trocas enquanto o Q (Dardo Ofuscante) estiver cegando você."
+    "Mortes antes dos 10 min (1,7 x 1) → use Escudo de Doran e Poção de Vida para aguentar a pressão do E (Tiro Tóxico).",
+    "CS aos 10 min (58,9 x 70) → não persiga Teemo quando ele usar W (Mover Depressa); priorize os últimos golpes."
   ],
   "fontes": [
-    "caminho_natural: vantagem na rota, abate solo equilibrado, dica de rota, duração da partida, itens, habilidades e dicas contra Teemo.",
-    "perfil_do_jogador: mortes antes dos 10 minutos.",
-    "historico_pessoal: resultados com Sion e contra Teemo."
+    "Vantagem de rota e desempenho por duração",
+    "Habilidades e recomendações contra Teemo",
+    "Tendências do jogador",
+    "Histórico pessoal"
   ]
 }

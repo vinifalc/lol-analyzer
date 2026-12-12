@@ -1,19 +1,20 @@
 {
-  "resumo": "Confronto equilibrado: desvie da Ressaca e respeite o aumento de poder de Olaf quando ele perde Vida.",
-  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; escolha Botas Galvanizadas de Aço.",
+  "resumo": "Confronto equilibrado: desvie da Q (Ressaca) e evite que Olaf recupere o machado para reduzir a pressão dele na rota.",
+  "inicio_da_partida": "Comece de Lâmina de Doran e Poção de Vida; Botas Galvanizadas de Aço são a opção mais escolhida.",
   "fase_de_rotas": [
-    "Desvie de Q (Ressaca) e evite que Olaf alcance o machado: isso reduz a agressividade dele na rota.",
-    "A dica é usar E (Contra-Ataque) quando Olaf estiver com pouca Vida para impedir que aproveite a passiva Fúria Berserker; isso não funciona durante R (Ragnarok), que o deixa imune a desarmes.",
-    "Como a rota e os abates solo são equilibrados, procure a janela de troca antes de Olaf ficar com pouca Vida: a Fúria Berserker aumenta a Velocidade de Ataque e o Roubo de Vida dele conforme perde Vida."
+    "Desvie da Q (Ressaca); se Olaf recuperar o machado, o tempo de recarga dela é redefinido.",
+    "Quando Olaf estiver com pouca Vida, use E (Contra-Ataque) para conter a pressão da passiva. Ela não é desativada por E; durante R (Ragnarok), Olaf fica imune a desarmes, então não conte com o atordoamento."
   ],
-  "plano_de_jogo": "Jax apresenta seu melhor resultado em partidas muito longas; jogue com segurança e aproveite se a partida se estender.",
-  "historico": "Com Jax, você tem 8 vitórias e 6 derrotas; contra Olaf, 1 vitória e 3 derrotas em amostra pequena.",
+  "plano_de_jogo": "Jax tende a ter vantagem em partidas muito longas; jogue com paciência e busque estender a partida.",
+  "historico": "Com Jax: 8 vitórias e 6 derrotas em 14 partidas. Contra Olaf: 1 vitória e 3 derrotas; amostra pequena.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → se Q (Ressaca) acertar, evite prolongar a troca: a habilidade reduz sua Armadura e Velocidade de Movimento."
+    "Mortes antes dos 10 min (1,7 x 1) → evite se expor à Q (Ressaca) e ao machado que Olaf pode recuperar.",
+    "CS aos 10 min (58,9 x 70) → priorize coletar tropas sem se aproximar da Q (Ressaca).",
+    "Ouro entre 10 e 15 min (-134,1 x 0) → impeça Olaf de recuperar o machado para reduzir a pressão durante a rota."
   ],
   "fontes": [
-    "caminho_natural: equilíbrio do confronto, dica, habilidades de Olaf, itens iniciais e tendência por duração.",
-    "perfil_do_jogador: mortes antes dos 10 min e referência.",
-    "historico_pessoal: resultados com Jax e contra Olaf."
+    "caminho_natural",
+    "perfil_do_jogador",
+    "historico_pessoal"
   ]
 }

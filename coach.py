@@ -30,17 +30,28 @@ REGRAS DE CONTEÚDO
 
 REGRAS DE LINGUAGEM
 8. Português do Brasil. Habilidades pela tecla e pelo nome em português (ex.: "R (Ragnarok)"); feitiços em português (ex.: Incendiar, Flash).
-9. Traduza rótulos internos (EVEN = equilibrado). Nunca escreva "dados", "taxa", "bloco" nem nomes de campos para o jogador, exceto na chave "fontes".
-10. Não repita a mesma orientação em seções diferentes.
+9. Traduza rótulos internos (EVEN = equilibrado). Nunca escreva "dados", "taxa", "bloco", "dica do OP.GG" nem nomes de campos para o jogador, exceto na chave "fontes".
+10. Não repita a mesma orientação em seções diferentes. Frases curtas."""
 
-FORMATO: JSON com as chaves
-"resumo" (1 frase),
-"inicio_da_partida" (1 frase com item inicial e botas),
-"fase_de_rotas" (lista de até 3 orientações),
-"plano_de_jogo" (1 frase),
-"historico" (1 frase),
-"alertas_pessoais" (lista de até 3),
-"fontes" (lista dizendo de qual bloco veio cada informação)."""
+ESQUEMA = {
+    "name": "plano_pre_jogo",
+    "strict": True,
+    "schema": {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["resumo", "inicio_da_partida", "fase_de_rotas", "plano_de_jogo",
+                     "historico", "alertas_pessoais", "fontes"],
+        "properties": {
+            "resumo": {"type": "string"},
+            "inicio_da_partida": {"type": "string"},
+            "fase_de_rotas": {"type": "array", "items": {"type": "string"}},
+            "plano_de_jogo": {"type": "string"},
+            "historico": {"type": "string"},
+            "alertas_pessoais": {"type": "array", "items": {"type": "string"}},
+            "fontes": {"type": "array", "items": {"type": "string"}},
+        },
+    },
+}
 
 
 def _historico(meu, oponente):
@@ -66,7 +77,7 @@ def aconselhar(meu, oponente):
     }
     resposta = cliente.chat.completions.create(
         model=MODELO,
-        response_format={"type": "json_object"},
+        response_format={"type": "json_schema", "json_schema": ESQUEMA},
         messages=[
             {"role": "system", "content": INSTRUCOES},
             {"role": "user", "content": json.dumps(dados, ensure_ascii=False)},
@@ -76,5 +87,5 @@ def aconselhar(meu, oponente):
 
 
 if __name__ == "__main__":
-    plano = aconselhar("Jax", "Olaf")
+    plano = aconselhar("Quinn", "Garen")
     print(json.dumps(plano, ensure_ascii=False, indent=2))

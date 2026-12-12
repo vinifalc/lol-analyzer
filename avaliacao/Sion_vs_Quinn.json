@@ -1,20 +1,19 @@
 {
-  "resumo": "A rota é equilibrada, mas Quinn tem vantagem nos abates solo: priorize a onda e evite trocas gratuitas.",
-  "inicio_da_partida": "Comece com Escudo de Doran e Poção de Vida; escolha Botas Galvanizadas de Aço.",
+  "resumo": "A rota é equilibrada, mas Quinn tem vantagem no abate solo: priorize uma fase segura e não force trocas desfavoráveis.",
+  "inicio_da_partida": "Comece de Escudo de Doran e Poção de Vida. Antes do nível 6, mantenha distância de Quinn e concentre-se nos minions.",
   "fase_de_rotas": [
-    "Antes do nível 6, mantenha distância e priorize limpar a onda: Quinn pode interromper sua Q com E (Salto).",
-    "Quando Rapina marcar você, afaste-se de Quinn para evitar o ataque fortalecido.",
-    "Se Quinn usar R (Retaguarda do Inimigo), causar dano nela remove temporariamente o bônus de velocidade de movimento; fique atento a ataques surpresa."
+    "Quinn pode interromper seu Q carregado com E (Salto). Enquanto ela puder responder, priorize limpar a onda em vez de preparar essa habilidade.",
+    "Quando Rapina marcar você, afaste-se para evitar o ataque básico fortalecido de Quinn."
   ],
-  "plano_de_jogo": "Sion tende a crescer em partidas longas; use o tempo para escalar e fique atento ao R (Retaguarda do Inimigo), que permite a Quinn cruzar o mapa rapidamente.",
-  "historico": "Com Sion, você tem 16 vitórias e 3 derrotas em 19 partidas; contra Quinn, está 1 a 1 em apenas 2 partidas, uma amostra pequena.",
+  "plano_de_jogo": "Sion tende a crescer em partidas muito longas; sobreviva à rota sem entregar abates à Quinn para chegar forte ao fim.",
+  "historico": "Com Sion: 16 vitórias e 3 derrotas em 19 partidas. Contra Quinn: 1 vitória e 1 derrota em 2 partidas; amostra pequena.",
   "alertas_pessoais": [
-    "Mortes antes dos 10 min (1,7 x 1) → recue quando Rapina marcar você, em vez de oferecer a Quinn uma troca favorável.",
-    "CS aos 10 min (58,9 x 70) → garanta os últimos golpes na onda antes de buscar trocas com Quinn."
+    "Mortes antes dos 10 min (1,7 x 1) → como Quinn tem vantagem no abate solo, recue em vez de insistir numa troca desfavorável.",
+    "Ouro entre 10 e 15 min (-134,1 x 0) → se Quinn usar R (Retaguarda do Inimigo), causar dano nela remove temporariamente a velocidade adicional."
   ],
   "fontes": [
-    "caminho_natural: confronto, dica, itens, botas, habilidades e duração da partida.",
-    "perfil_do_jogador: tendências pessoais e referências.",
-    "historico_pessoal: resultados com Sion e contra Quinn."
+    "Confronto, itens e habilidades",
+    "Tendências pessoais",
+    "Histórico pessoal"
   ]
 }
