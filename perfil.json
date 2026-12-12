@@ -1,0 +1,40 @@
+{
+  "partidas_top": 113,
+  "tendencias": [
+    {
+      "metrica": "mortes antes dos 10 min",
+      "valor_recente": 2.0,
+      "valor_antigo": 1.4,
+      "referencia": 1,
+      "piorou": true
+    },
+    {
+      "metrica": "CS aos 10 min",
+      "valor_recente": 58.4,
+      "valor_antigo": 59.4,
+      "referencia": 70,
+      "piorou": false
+    },
+    {
+      "metrica": "CS por minuto",
+      "valor_recente": 5.6,
+      "valor_antigo": 5.5,
+      "referencia": 7,
+      "piorou": false
+    },
+    {
+      "metrica": "mortes por partida",
+      "valor_recente": 8.1,
+      "valor_antigo": 6.7,
+      "referencia": 5,
+      "piorou": true
+    },
+    {
+      "metrica": "ouro ganho ou perdido entre 10 e 15 min",
+      "valor_recente": -202.1,
+      "valor_antigo": -66.2,
+      "referencia": 0,
+      "piorou": true
+    }
+  ]
+}
