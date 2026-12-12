@@ -1,0 +1,18 @@
+{
+  "resumo": "Garen tem vantagem na rota e nos abates solo; com Sion, evite oferecer uma luta favorável a ele.",
+  "inicio_da_partida": "Comece com Escudo de Doran e Poção de Vida; escolha Botas Galvanizadas de Aço.",
+  "fase_de_rotas": [
+    "A partir do nível 6, evite ficar com pouca Vida ao alcance de Incendiar + R (Justiça Demaciana); use suas habilidades para disputar o farm, não para forçar luta.",
+    "Se não conseguir sair do alcance de E (Julgamento), mova-se através de tropas aliadas para reduzir o dano; cuidado ao atacar Garen em arbustos, onde o giro pode causar dano total."
+  ],
+  "plano_de_jogo": "Sion apresenta melhores resultados em partidas bem longas; concentre-se em chegar a esse estágio.",
+  "historico": "Você tem 16 vitórias e 3 derrotas com Sion; contra Garen, são 3 vitórias e 5 derrotas em uma amostra pequena.",
+  "alertas_pessoais": [
+    "Mortes antes dos 10 min (1,7 x 1) → respeite Q (Acerto Decisivo): ele remove lentidão e silencia, então recue antes que Garen encurte a distância."
+  ],
+  "fontes": [
+    "caminho_natural: vantagem, dica, duração da partida, item inicial, botas e habilidades de Garen.",
+    "perfil_do_jogador: mortes antes dos 10 minutos.",
+    "historico_pessoal: resultados com Sion e contra Garen."
+  ]
+}

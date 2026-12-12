@@ -1,0 +1,20 @@
+{
+  "resumo": "Quinn tem vantagem na rota e no abate solo contra Garen.",
+  "inicio_da_partida": "Comece de Lâmina de Doran e Poção de Vida, com Botas da Rapidez.",
+  "fase_de_rotas": [
+    "Aproxime-se para causar dano quando Q (Acerto Decisivo) estiver em recarga; com Q disponível, Garen ganha velocidade e remove Lentidão, então não conte com ela para escapar.",
+    "Evite lutar contra Garen em arbustos: E (Julgamento) pode causar dano total; se não conseguir sair do raio, atravesse tropas aliadas para reduzir o dano.",
+    "Não dê pausas longas entre pressões: a passiva Perseverança regenera a Vida de Garen se ele não receber dano ou habilidades por um tempo."
+  ],
+  "plano_de_jogo": "A Quinn não cresce de forma consistente em partidas longas e cai aos 40 minutos; tente converter a vantagem antes de a partida se estender.",
+  "historico": "Com Quinn, você tem 8 vitórias e 11 derrotas em 19 partidas; contra Garen, 3 vitórias e 5 derrotas em 8 partidas, uma amostra pequena.",
+  "alertas_pessoais": [
+    "mortes antes dos 10 min (1,7 x 1) → recue quando sua Vida estiver baixa, pois R (Justiça Demaciana) pode executar você.",
+    "CS aos 10 min (58,9 x 70) → mantenha o farm sem se expor ao E (Julgamento), que causa dano ao redor de Garen."
+  ],
+  "fontes": [
+    "caminho_natural: vantagem do confronto, dica contra Garen, habilidades, itens iniciais e tendência por duração da partida.",
+    "perfil_do_jogador: médias pessoais de mortes antes dos 10 minutos e CS aos 10 minutos, comparadas às referências.",
+    "historico_pessoal: resultados com Quinn e contra Garen."
+  ]
+}

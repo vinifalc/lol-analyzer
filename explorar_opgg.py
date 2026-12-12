@@ -5,8 +5,7 @@ from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 
 URL = "https://mcp-api.op.gg/mcp"
-INTERESSE = ["lol_get_lane_matchup_guide", "lol_get_champion_analysis"]
-
+INTERESSE = ["lol_list_champion_details"]
 
 async def main():
     async with streamable_http_client(URL) as canais:

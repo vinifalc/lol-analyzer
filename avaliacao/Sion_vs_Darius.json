@@ -1,0 +1,20 @@
+{
+  "resumo": "Darius tem vantagem na rota e no duelo solo, então com Sion priorize sobreviver à pressão inicial.",
+  "inicio_da_partida": "Comece com Escudo de Doran e Poção de Vida; compre Botas Galvanizadas de Aço.",
+  "fase_de_rotas": [
+    "Evite ser puxado pelo E (Apreender) de Darius e não prolongue trocas que acumulem Hemorragia da passiva até 5 acúmulos.",
+    "Quando o Q (Dizimar) estiver em recarga, há uma janela para contestar a rota com suas habilidades; evite a lâmina, que causa mais dano e cura Darius.",
+    "Se ele estiver em vantagem, não tente pressioná-lo: Darius tem capacidade limitada para escapar, mas a recomendação de avançar só vale quando você estiver à frente."
+  ],
+  "plano_de_jogo": "Sion tende a crescer em partidas longas; priorize chegar ao fim da partida em vez de forçar duelos com Darius.",
+  "historico": "Com Sion, você tem 16 vitórias e 3 derrotas em 19 partidas; contra Darius, 1 vitória e 3 derrotas em 4 partidas — amostra pequena.",
+  "alertas_pessoais": [
+    "Mortes por partida (7,4 x 5) → evite oferecer eliminações a Darius: a R (Guilhotina de Noxus) tem o tempo de recarga zerado brevemente quando finaliza um alvo.",
+    "CS aos 10 min (58,9 x 70) → busque tropas sem ser atingido pela lâmina do Q (Dizimar), que cura Darius quando acerta campeões."
+  ],
+  "fontes": [
+    "caminho_natural: vantagem do confronto, dica, habilidades de Darius, item inicial, botas e desempenho por duração.",
+    "perfil_do_jogador: mortes por partida e CS aos 10 minutos.",
+    "historico_pessoal: resultados com Sion e contra Darius."
+  ]
+}

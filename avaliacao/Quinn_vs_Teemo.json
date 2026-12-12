@@ -1,0 +1,20 @@
+{
+  "resumo": "Quinn e Teemo têm um confronto equilibrado, então a execução da rota será decisiva.",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; escolha Botas da Rapidez.",
+  "fase_de_rotas": [
+    "O Q (Dardo Ofuscante) de Teemo bloqueia sua passiva (P): evite ser atingido e não conte com ela enquanto estiver cega.",
+    "O E (Tiro Tóxico) pune quem troca e recua; mantenha distância segura até estar pronta para atacar.",
+    "Use a Lente do Oráculo para encontrar e destruir os cogumelos do R (Armadilha Venenosa) perto de locais importantes."
+  ],
+  "plano_de_jogo": "Quinn oscila, mas seu resultado cai em partidas muito longas; procure fechar antes dos 40 minutos, quando fica em 33,3%.",
+  "historico": "Com Quinn, você tem 8 vitórias e 11 derrotas; contra Teemo, 3 vitórias e 5 derrotas, mas essa amostra é pequena.",
+  "alertas_pessoais": [
+    "Mortes antes dos 10 min (1,7 x 1) → se Teemo sair da invisibilidade, respeite o aumento temporário de Velocidade de Ataque de Elemento-Surpresa.",
+    "CS aos 10 min (58,9 x 70) → priorize os últimos golpes em vez de perseguir Teemo sob o veneno do Tiro Tóxico."
+  ],
+  "fontes": [
+    "caminho_natural: confronto, dica, duração, itens, habilidades e recomendações contra Teemo.",
+    "perfil_do_jogador: mortes antes dos 10 minutos e CS aos 10 minutos.",
+    "historico_pessoal: resultados com Quinn e contra Teemo."
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "por_campeao": {
+    "Aatrox": {
+      "partidas": 5,
+      "vitorias": 1,
+      "derrotas": 4
+    },
+    "Ambessa": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Ashe": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Cassiopeia": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Chogath": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Darius": {
+      "partidas": 3,
+      "vitorias": 2,
+      "derrotas": 1
+    },
+    "DrMundo": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Fiora": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Garen": {
+      "partidas": 5,
+      "vitorias": 5,
+      "derrotas": 0
+    },
+    "Gnar": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Irelia": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Jax": {
+      "partidas": 14,
+      "vitorias": 8,
+      "derrotas": 6
+    },
+    "Kayle": {
+      "partidas": 5,
+      "vitorias": 1,
+      "derrotas": 4
+    },
+    "Kennen": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Malphite": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Naafiri": {
+      "partidas": 2,
+      "vitorias": 0,
+      "derrotas": 2
+    },
+    "Nasus": {
+      "partidas": 4,
+      "vitorias": 3,
+      "derrotas": 1
+    },
+    "Olaf": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Quinn": {
+      "partidas": 19,
+      "vitorias": 8,
+      "derrotas": 11
+    },
+    "Renekton": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Rumble": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Shyvana": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Sion": {
+      "partidas": 19,
+      "vitorias": 16,
+      "derrotas": 3
+    },
+    "TahmKench": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Teemo": {
+      "partidas": 3,
+      "vitorias": 2,
+      "derrotas": 1
+    },
+    "Trundle": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Tryndamere": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Urgot": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Varus": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Vayne": {
+      "partidas": 9,
+      "vitorias": 5,
+      "derrotas": 4
+    },
+    "Yasuo": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Yone": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    }
+  },
+  "por_adversario": {
+    "Aatrox": {
+      "partidas": 4,
+      "vitorias": 2,
+      "derrotas": 2
+    },
+    "Akali": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Ambessa": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Chogath": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Corki": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Darius": {
+      "partidas": 4,
+      "vitorias": 1,
+      "derrotas": 3
+    },
+    "Gangplank": {
+      "partidas": 2,
+      "vitorias": 2,
+      "derrotas": 0
+    },
+    "Garen": {
+      "partidas": 8,
+      "vitorias": 3,
+      "derrotas": 5
+    },
+    "Gnar": {
+      "partidas": 3,
+      "vitorias": 2,
+      "derrotas": 1
+    },
+    "Heimerdinger": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Illaoi": {
+      "partidas": 2,
+      "vitorias": 2,
+      "derrotas": 0
+    },
+    "Irelia": {
+      "partidas": 5,
+      "vitorias": 3,
+      "derrotas": 2
+    },
+    "Jax": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Jayce": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Kassadin": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Katarina": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Kayle": {
+      "partidas": 3,
+      "vitorias": 0,
+      "derrotas": 3
+    },
+    "Kayn": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Kennen": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Kled": {
+      "partidas": 3,
+      "vitorias": 2,
+      "derrotas": 1
+    },
+    "LeeSin": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Malphite": {
+      "partidas": 4,
+      "vitorias": 3,
+      "derrotas": 1
+    },
+    "MasterYi": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Mordekaiser": {
+      "partidas": 6,
+      "vitorias": 3,
+      "derrotas": 3
+    },
+    "Nasus": {
+      "partidas": 2,
+      "vitorias": 0,
+      "derrotas": 2
+    },
+    "Olaf": {
+      "partidas": 4,
+      "vitorias": 1,
+      "derrotas": 3
+    },
+    "Pantheon": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Poppy": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Quinn": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Rammus": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Renekton": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Riven": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Sett": {
+      "partidas": 4,
+      "vitorias": 2,
+      "derrotas": 2
+    },
+    "Shen": {
+      "partidas": 4,
+      "vitorias": 2,
+      "derrotas": 2
+    },
+    "Shyvana": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Singed": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "TahmKench": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Teemo": {
+      "partidas": 8,
+      "vitorias": 3,
+      "derrotas": 5
+    },
+    "Trundle": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Tryndamere": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Udyr": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Urgot": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Vayne": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Viego": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Vladimir": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Volibear": {
+      "partidas": 3,
+      "vitorias": 2,
+      "derrotas": 1
+    },
+    "XinZhao": {
+      "partidas": 1,
+      "vitorias": 0,
+      "derrotas": 1
+    },
+    "Yasuo": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Yone": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    },
+    "Yorick": {
+      "partidas": 4,
+      "vitorias": 2,
+      "derrotas": 2
+    },
+    "Zaahen": {
+      "partidas": 2,
+      "vitorias": 1,
+      "derrotas": 1
+    },
+    "Zilean": {
+      "partidas": 1,
+      "vitorias": 1,
+      "derrotas": 0
+    }
+  }
+}

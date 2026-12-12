@@ -1,0 +1,20 @@
+{
+  "resumo": "Jax tem vantagem na rota e nos duelos solo; busque trocas curtas antes que a Hemorragia de Darius acumule.",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; escolha Botas Galvanizadas de Aço.",
+  "fase_de_rotas": [
+    "Quando Darius usar Apreender (E), ative Contra-Ataque (E) para atordoá-lo, acerte-o e recue com Salto Atacante (Q).",
+    "Evite a lâmina de Dizimar (Q): ela causa mais dano e cura Darius se acertar você com a lâmina.",
+    "Quando Dizimar (Q) estiver em recarga, pressione a troca: Darius fica vulnerável e tem pouca capacidade de escapar."
+  ],
+  "plano_de_jogo": "Jax apresenta melhor resultado em partidas muito longas; se a rota ficar difícil, preserve-se para chegar forte ao fim.",
+  "historico": "Com Jax, você tem 8 vitórias e 6 derrotas em 14 partidas; contra Darius, 1 vitória e 3 derrotas em 4 — amostra pequena; como o confronto favorece Jax, o histórico sugere que a execução é o ponto a corrigir.",
+  "alertas_pessoais": [
+    "Mortes antes dos 10 min (1,7 x 1) → evite prolongar trocas enquanto Hemorragia acumula; recue com Salto Atacante (Q).",
+    "CS aos 10 min (58,9 x 70) → priorize tropas sem tomar a lâmina de Dizimar (Q), que causa mais dano e cura Darius."
+  ],
+  "fontes": [
+    "caminho_natural: vantagem, itens, habilidades, dica de confronto e resultado por duração.",
+    "perfil_do_jogador: tendências pessoais e referências.",
+    "historico_pessoal: resultados com Jax e contra Darius."
+  ]
+}

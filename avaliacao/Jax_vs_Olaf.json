@@ -1,0 +1,19 @@
+{
+  "resumo": "Confronto equilibrado: desvie da Ressaca e respeite o aumento de poder de Olaf quando ele perde Vida.",
+  "inicio_da_partida": "Comece com Lâmina de Doran e Poção de Vida; escolha Botas Galvanizadas de Aço.",
+  "fase_de_rotas": [
+    "Desvie de Q (Ressaca) e evite que Olaf alcance o machado: isso reduz a agressividade dele na rota.",
+    "A dica é usar E (Contra-Ataque) quando Olaf estiver com pouca Vida para impedir que aproveite a passiva Fúria Berserker; isso não funciona durante R (Ragnarok), que o deixa imune a desarmes.",
+    "Como a rota e os abates solo são equilibrados, procure a janela de troca antes de Olaf ficar com pouca Vida: a Fúria Berserker aumenta a Velocidade de Ataque e o Roubo de Vida dele conforme perde Vida."
+  ],
+  "plano_de_jogo": "Jax apresenta seu melhor resultado em partidas muito longas; jogue com segurança e aproveite se a partida se estender.",
+  "historico": "Com Jax, você tem 8 vitórias e 6 derrotas; contra Olaf, 1 vitória e 3 derrotas em amostra pequena.",
+  "alertas_pessoais": [
+    "Mortes antes dos 10 min (1,7 x 1) → se Q (Ressaca) acertar, evite prolongar a troca: a habilidade reduz sua Armadura e Velocidade de Movimento."
+  ],
+  "fontes": [
+    "caminho_natural: equilíbrio do confronto, dica, habilidades de Olaf, itens iniciais e tendência por duração.",
+    "perfil_do_jogador: mortes antes dos 10 min e referência.",
+    "historico_pessoal: resultados com Jax e contra Olaf."
+  ]
+}
