@@ -1,11 +1,10 @@
 import asyncio
-import json
 
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 
 URL = "https://mcp-api.op.gg/mcp"
-INTERESSE = ["lol_list_champion_details"]
+
 
 async def main():
     async with streamable_http_client(URL) as canais:
@@ -16,10 +15,8 @@ async def main():
 
             print(f"Ferramentas disponíveis: {len(resposta.tools)}\n")
             for ferramenta in resposta.tools:
-                if ferramenta.name in INTERESSE:
-                    print("=" * 60)
-                    print(ferramenta.name)
-                    print(ferramenta.description)
-                    print(json.dumps(ferramenta.input_schema, indent=2, ensure_ascii=False))
+                if ferramenta.name.startswith("lol_"):
+                    print(f"- {ferramenta.name}: {ferramenta.description[:200]}\n")
+
 
 asyncio.run(main())

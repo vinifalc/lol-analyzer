@@ -4,3 +4,6 @@ __pycache__/
 .DS_Store
 lol.db
 *.csv
+*.bak
+minimapa_teste.html
+ddragon_itens_descricao.json

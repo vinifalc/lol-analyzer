@@ -72,6 +72,7 @@ for match_id in top_ids:
         continue
 
     nomes = {p["participantId"]: p["championName"] for p in jogadores}
+    times = {p["participantId"]: p["teamId"] for p in jogadores}
     eu_id, op_id = eu["participantId"], op["participantId"]
     frames = linha_tempo["info"]["frames"]
     eventos = [e for f in frames for e in f["events"]]
@@ -141,7 +142,38 @@ for match_id in top_ids:
             "dif_nivel_para_o_oponente": f_eu["level"] - f_op["level"],
         }
 
-    mortes, abates = [], []
+    # ---------- posições para o minimapa de cada morte ----------
+    def mapa_da_morte(evento, minuto):
+        """Ponto da morte, os 10 jogadores no início do minuto e o seu trajeto nos 2 min antes."""
+        m = int(evento["timestamp"] // 60000)
+        ponto = evento.get("position")
+        if not ponto or m >= len(frames):
+            return None
+        quadro = frames[m]["participantFrames"]
+        jogadores_no_mapa = []
+        for pid, campeao in nomes.items():
+            pos = quadro.get(str(pid), {}).get("position")
+            if pos:
+                jogadores_no_mapa.append({
+                    "campeao": campeao,
+                    "time": "aliado" if times[pid] == eu["teamId"] else "inimigo",
+                    "eu": pid == eu_id,
+                    "x": pos["x"], "y": pos["y"],
+                })
+        trajeto = []
+        for k in range(max(0, m - 2), m + 1):
+            pos = frames[k]["participantFrames"][str(eu_id)].get("position")
+            if pos:
+                trajeto.append({"min": k, "x": pos["x"], "y": pos["y"]})
+        return {
+            "min": minuto,             # mesmo minuto da morte na lista "mortes"
+            "posicoes_do_minuto": m,   # as posições dos jogadores são do início deste minuto
+            "morte": {"x": ponto["x"], "y": ponto["y"]},
+            "jogadores": jogadores_no_mapa,
+            "seu_trajeto": trajeto,
+        }
+
+    mortes, abates, mapas = [], [], []
     for e in eventos:
         if e["type"] != "CHAMPION_KILL":
             continue
@@ -157,6 +189,9 @@ for match_id in top_ids:
                 **contexto_morte(e),
                 **pico_de_item(minuto),
             })
+            mapa = mapa_da_morte(e, minuto)
+            if mapa:
+                mapas.append(mapa)
         elif e.get("killerId") == eu_id or eu_id in ajudantes:
             abates.append({
                 "min": minuto,
@@ -197,6 +232,7 @@ for match_id in top_ids:
             "do_oponente": sum(1 for e in eventos if e["type"] == "TURRET_PLATE_DESTROYED"
                                and e.get("killerId") == op_id),
         },
+        "mapas_das_mortes": mapas,  # só para o minimapa do painel; não vai para o modelo
     })
 
 detalhes.sort(key=lambda d: d["data"], reverse=True)
@@ -205,7 +241,12 @@ with open("partidas_detalhe.json", "w", encoding="utf-8") as f:
 
 print(f"{len(detalhes)} partidas detalhadas")
 exemplo = next(d for d in detalhes if d["campeao"] == "Vayne" and d["oponente"] == "Garen")
-print("\nMortes com pico de item:")
-for morte in exemplo["mortes"]:
-    print(morte["min"], "| itens a mais do oponente:", morte["itens_a_mais_do_oponente"],
-          "| item recente:", morte["item_recente_do_oponente"])
+print("\nMinimapa da primeira morte (Vayne vs Garen):")
+if exemplo["mapas_das_mortes"]:
+    mapa = exemplo["mapas_das_mortes"][0]
+    print("Morte aos", mapa["min"], "min no ponto", mapa["morte"])
+    print("Posições do início do minuto", mapa["posicoes_do_minuto"])
+    for j in mapa["jogadores"]:
+        marca = " (você)" if j["eu"] else ""
+        print(f"  {j['campeao']:<12} {j['time']:<8} x={j['x']:>5} y={j['y']:>5}{marca}")
+    print("Seu trajeto:", [(t["min"], t["x"], t["y"]) for t in mapa["seu_trajeto"]])
